@@ -1,0 +1,207 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Podcast Portfolio - Anushka</title>
+    <link rel="stylesheet" href="style.css">
+<!------------------------ Google Font --------------------------------------------------->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>  
+    <body>
+<!-- ----------------------------------------------navbar--------------------------------------------- -->
+        <nav class="navbar">
+            <ul class="nav-links" id="sidemenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#journey">Themes</a></li>
+                <li><a href="#skill">Timeline</a></li>
+                <li><a href="#projects">Prizes</a></li>
+                <li><a href="#contact">Contact</a></li>  
+             <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+<!-------------------------------------------------- Home ------------------------------------------------>
+        <section class="hero" id="home">
+                <div class="hero-text">
+                    <h1><i class="ri-customer-service-fill"></i>  Hackathon 2026</h1>
+                    <p>Build. Innovate. Win.</p>
+                    <button class="btn" onclick="startListening(this)" ><i class="ri-play-fill"></i> Start Listening</button>
+               <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/anushkadhakar/" target="_blank">
+                        <i class="ri-linkedin-box-fill"></i>
+                    </a>
+                    <a href="https://github.com/anushkadhakar1" target="_blank">
+                        <i class="ri-github-fill"></i>
+                    </a>
+                    <a href="anushkadhakar442@gmail.com">
+                        <i class="ri-mail-fill"></i>
+                    </a>
+                    <a href="https://www.instagram.com/anushkaaaa____04/" target="_blank">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                </div>
+
+               
+               
+                </div>
+                
+                <div class="player hidden" id="playerBox">
+                    <img src="./home.png" alt="Hackathon image">
+                    <h3>Now Playing</h3>
+                    <div class="wave"></div>
+                    <p id="currentEp" >Episode 1: About Hackathon</p>
+                    <button onclick="event.stopPropagation(); prevEpisode()"><i class="ri-rewind-mini-fill"></i></button>
+                    <button onclick="event.stopPropagation(); resetPodcast()"><i class="ri-loop-left-line"></i></button>
+                    <button onclick="event.stopPropagation(); nextEpisode()"><i class="ri-speed-mini-fill"></i></button>
+                    <audio id="podcastAudio" >Your browser does not support audio.</audio>
+                        <div id="e1" class="progress"></div>
+                        <div id="e2" class="progress"></div>
+                        <div id="e3" class="progress"></div>                        
+                        <div id="e4" class="progress"></div>                        
+                        <div id="e5" class="progress"></div>                        
+                        <div id="e6" class="progress"></div>                        
+
+                    </div>
+        </section>
+<!------------------------------------ intro ------------------------------------------------->
+        <section id="about">
+                <div class="reveal-section">
+                <div class="container">
+                    <div class="row">
+                    <div class="about-col-1">
+                        <img src="./about.png"/>
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title " onclick="selectEpisode(1)"> Episode 1: About Hackathon</h1>
+                        <p class="line reveal">This is a 24-hour innovation event where developers solve real-world problems.
+                            “Every innovation begins with a challenge…
+                            and this is where that challenge takes its first step.
+                            Hackathon 2026 is not just an event…
+                            it's an intense 24-hour journey
+                            where ideas are tested, limits are pushed,
+                            and breakthroughs are created.
+                            Here, developers don't just write code…
+                            they solve real-world problems…
+                            they think beyond boundaries…
+                            and they build something that truly matters.
+                            Because this is not about just coding…
+                            it's about thinking differently…
+                            building smarter…
+                            and discovering what you're capable of —
+                            when time is limited…
+                            but your ideas are limitless.
+                        </p>
+                    </div>
+                    </div>
+                    </div>
+                </div>
+        </section>
+<!-- ------------------------------------------------------- journey--------------------------------------------------- -->
+        <section id="journey" >
+                <div class="journey-1">
+  <h1 class="sub-title">Episode 2: Select your track</h1>
+
+  <div class="theme-grid">
+
+    <div class="theme-card ai" onclick="openTrailer(0)">
+      <i class="ri-robot-2-line"></i>
+      <h2>AI</h2>
+      <p>Build intelligent systems</p>
+    </div>
+
+    <div class="theme-card web" onclick="openTrailer(1)">
+      <i class="ri-global-line"></i>
+      <h2>Web Dev</h2>
+      <p>Create modern websites</p>
+    </div>
+
+    <div class="theme-card block" onclick="openTrailer(2)">
+      <i class="ri-links-line"></i>
+      <h2>Blockchain</h2>
+      <p>Decentralized future</p>
+    </div>
+
+    <div class="theme-card health" onclick="openTrailer(3)">
+      <i class="ri-heart-pulse-line"></i>
+      <h2>Healthcare</h2>
+      <p>Tech for life</p>
+    </div>
+
+  </div>
+</div>
+                <!-- CINEMA PLAYER -->
+    <div id="cinemaPlayer" class="cinema-player hidden">
+        <div class="spotlight"></div>
+        <h1 id="movieTitle"></h1>
+        <p id="movieStory"></p>
+        <div class="wave cinema-wave"></div>
+        <button onclick="closeTrailer()"> Exit Cinema</button>
+        </div>
+        </section>
+<!-- -----------------------------------------------------------skills------------------------------------------- -->
+       <section id="skill">
+            <div class="reveal-section">
+            <h2 class="sub-title " onclick="selectEpisode(3)"> Episode 3: Timeline</h2>
+            <div class="timeline-container"></div>
+                    <div class="timeline-item">Registration Start at 10:00 am </div>
+                    <div class="timeline-item">Hackathon Begins at 12: 00 pm</div>
+                    <div class="timeline-item">Submission Deadline at 4:00 pm</div>
+                    <div class="timeline-item">Results at 6:00 pm</div>
+            </div>
+            </div>
+        </section>
+
+<!-- ------------------------------------------------------Projects----------------------------------------------------- -->
+
+<section id="projects" class="cinema-section" >
+    <h2 class="cinema-title"onclick="selectEpisode(4)">Episode 4: Prizes </h2>
+       <div class="movie-card" >
+           <h1>First prize</h1>
+           <h2>₹50,000</h2>
+       </div>
+
+  <!-- CINEMA PLAYER
+    <div id="cinemaPlayer" class="cinema-player hidden">
+        <div class="spotlight"></div>
+        <h1 id="movieTitle"></h1>
+        <p id="movieStory"></p>
+        <div class="wave cinema-wave"></div>
+        <button onclick="closeTrailer()"> Exit Cinema</button>
+    </div> -->
+     <div class="movie-card" >
+            <h1>Second prize</h1>
+           <h2>₹30,000</h2>
+       </div>
+         <div class="movie-card" >
+            <h1>Third prize</h1>
+           <h2>₹10,000 </h2>
+       </div>
+</section>
+
+<!-- ----------------------------------------------contct--------------------------------------------- -->
+
+<section id="contact" class="contact-section">
+  <h2 class="contact-title" onclick="selectEpisode(5)">Episode 5: Connect With Me </h2>
+  <div class="contact-container">
+    <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="5" placeholder="Your Message..." required></textarea>
+        <button type="submit"> Send Message</button>
+    </form>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
